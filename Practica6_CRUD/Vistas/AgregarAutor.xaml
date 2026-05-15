@@ -1,0 +1,26 @@
+﻿<UserControl x:Class="Practica6_CRUD.Vistas.AgregarAutor"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Practica6_CRUD.Vistas"
+             mc:Ignorable="d"
+d:DesignHeight="400" d:DesignWidth="500" Background="White">
+    <Grid>
+        <StackPanel Margin="50,40">
+            <Label Content="Nombre:"/>
+            <TextBox x:Name="nomTxt" Margin="0,0,0,15"/>
+            <Label Content="Primer Apellido:"/>
+            <TextBox x:Name="ape1Txt" Margin="0,0,0,15"/>
+            <Label Content="Segundo Apellido:"/>
+            <TextBox x:Name="ape2Txt" Margin="0,0,0,15"/>
+            <Label Content="Nacionalidad:"/>
+            <TextBox x:Name="nacTxt" Margin="0,0,0,25"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Guardar" Width="100" Height="30" Margin="10,0" Click="guardaBtn_Click"/>
+                <Button Content="Cancelar" Width="100" Height="30" Margin="10,0" Click="cancelBtn_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

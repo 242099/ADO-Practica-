@@ -1,0 +1,26 @@
+﻿<UserControl x:Class="Practica6_CRUD.Vistas.BuscarAutor"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Practica6_CRUD.Vistas"
+ mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="600" Background="White">
+    <Grid>
+        <Label Content="Nombre o Apellido:" HorizontalAlignment="Left" Margin="40,30,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="buscaTxt" HorizontalAlignment="Left" Margin="160,34,0,0" VerticalAlignment="Top" Width="200" Height="22"/>
+        <Button x:Name="buscaBtn" Content="Buscar" HorizontalAlignment="Left" Margin="380,34,0,0" VerticalAlignment="Top" Width="80" Height="25" Click="buscaBtn_Click"/>
+
+        <ListView x:Name="lvAut" Margin="20,80,20,20">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="ID" Width="50" DisplayMemberBinding="{Binding idAutor}"/>
+                    <GridViewColumn Header="Nombre" Width="130" DisplayMemberBinding="{Binding nombreAutor}"/>
+                    <GridViewColumn Header="Primer Apellido" Width="130" DisplayMemberBinding="{Binding apellido1}"/>
+                    <GridViewColumn Header="Segundo Apellido" Width="130" DisplayMemberBinding="{Binding apellido2}"/>
+                    <GridViewColumn Header="Nacionalidad" Width="100" DisplayMemberBinding="{Binding nacionalidad}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</UserControl>

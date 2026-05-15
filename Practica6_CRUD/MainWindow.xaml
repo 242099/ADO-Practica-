@@ -1,0 +1,37 @@
+﻿<Window x:Class="Practica6_CRUD.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Practica6_CRUD"
+        mc:Ignorable="d"
+Title="Mi Libreria" Height="450" Width="800">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" FontSize="20">
+            <MenuItem Header="Libros">
+                <MenuItem Header="Nuevo" Click="NuevoLibro_Click"/>
+                <MenuItem Header="Mostrar todos" Click="MostrarLibros_Click"/>
+                <MenuItem Header="Consultar libro" Click="ConsultarLibro_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Editoriales">
+                <MenuItem x:Name="NuevaEdItm" Header="_Nuevo"
+Click="NuevaEdItm_Click"/>
+                <MenuItem x:Name="MostrarEdItm" Header="_Mostrar todos"
+Click="MostrarEdItm_Click"/>
+                <MenuItem x:Name="BuscaEditItm" Header="Consultar editorial"
+Click="BuscaEditItm_Click"/>
+            </MenuItem>
+            <MenuItem Header="Géneros">
+                <MenuItem Header="Nuevo" Click="NuevoGenero_Click"/>
+                <MenuItem Header="Mostrar todos" Click="MostrarGeneros_Click"/>
+                <MenuItem Header="Consultar género" Click="ConsultarGenero_Click"/>
+            </MenuItem>
+            <MenuItem Header="Autores">
+                <MenuItem Header="Nuevo" Click="NuevoAutor_Click"/>
+                <MenuItem Header="Mostrar todos" Click="MostrarAutores_Click"/>
+                <MenuItem Header="Consultar autor(a)" Click="ConsultarAutor_Click"/>
+            </MenuItem>
+        </Menu>
+        <ContentControl x:Name="Contenido"/>
+    </DockPanel>
+</Window>

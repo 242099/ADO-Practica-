@@ -1,0 +1,655 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\servicios\\serviciolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:servicios\\serviciolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistaautores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistaautores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistaautores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistaautores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistasgeneros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistasgeneros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistasgeneros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistasgeneros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\servicios\\serviciogenero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:servicios\\serviciogenero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\servicios\\servicioautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:servicios\\servicioautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregarlibro.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregarlibro.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregareditorial.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregareditorial.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\agregareditorial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\agregareditorial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\servicios\\servicioeditorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:servicios\\servicioeditorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistalibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistalibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistalibros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistalibros.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\modelos\\vistalibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:modelos\\vistalibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistaeditoriales.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistaeditoriales.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscaedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscaedit.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\buscaedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\buscaedit.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\vistas\\vistaeditoriales.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:vistas\\vistaeditoriales.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\modelos\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:modelos\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\modelos\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:modelos\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\modelos\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:modelos\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|d:\\visual studio proyects\\source\\repos\\practica6_crud\\practica6_crud.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{18BD60C5-AD93-4768-95D2-713831C94298}|Practica6_CRUD.csproj|solutionrelative:practica6_crud.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VistaAutores.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaAutores.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaAutores.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaAutores.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaAutores.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:51:09.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServicioLibro.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioLibro.cs",
+              "RelativeDocumentMoniker": "Servicios\\ServicioLibro.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioLibro.cs",
+              "RelativeToolTip": "Servicios\\ServicioLibro.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAqwHEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:56:00.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VistaAutores.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaAutores.xaml",
+              "RelativeDocumentMoniker": "Vistas\\VistaAutores.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaAutores.xaml",
+              "RelativeToolTip": "Vistas\\VistaAutores.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:34:03.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AgregarAutor.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarAutor.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarAutor.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarAutor.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarAutor.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:32:07.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AgregarAutor.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarAutor.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarAutor.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarAutor.xaml",
+              "RelativeToolTip": "Vistas\\AgregarAutor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:31:41.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServicioAutor.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioAutor.cs",
+              "RelativeDocumentMoniker": "Servicios\\ServicioAutor.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioAutor.cs",
+              "RelativeToolTip": "Servicios\\ServicioAutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:06:02.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServicioGenero.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioGenero.cs",
+              "RelativeDocumentMoniker": "Servicios\\ServicioGenero.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioGenero.cs",
+              "RelativeToolTip": "Servicios\\ServicioGenero.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAUwHYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:07:50.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VistasGeneros.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistasGeneros.xaml",
+              "RelativeDocumentMoniker": "Vistas\\VistasGeneros.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistasGeneros.xaml",
+              "RelativeToolTip": "Vistas\\VistasGeneros.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:16:49.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VistasGeneros.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistasGeneros.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistasGeneros.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistasGeneros.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistasGeneros.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:17:25.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-12T05:25:24.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BuscarAutor.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarAutor.xaml",
+              "RelativeDocumentMoniker": "Vistas\\BuscarAutor.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarAutor.xaml",
+              "RelativeToolTip": "Vistas\\BuscarAutor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:34:43.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AgregarGenero.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarGenero.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarGenero.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarGenero.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarGenero.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAEwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:09:59.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwDcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:04:04.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BuscarLibro.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarLibro.xaml",
+              "RelativeDocumentMoniker": "Vistas\\BuscarLibro.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarLibro.xaml",
+              "RelativeToolTip": "Vistas\\BuscarLibro.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:42:01.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BuscarLibro.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarLibro.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\BuscarLibro.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarLibro.xaml.cs",
+              "RelativeToolTip": "Vistas\\BuscarLibro.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:42:18.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BuscarGenero.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarGenero.xaml",
+              "RelativeDocumentMoniker": "Vistas\\BuscarGenero.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarGenero.xaml",
+              "RelativeToolTip": "Vistas\\BuscarGenero.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:25:38.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AgregarGenero.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarGenero.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarGenero.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarGenero.xaml",
+              "RelativeToolTip": "Vistas\\AgregarGenero.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T03:09:28.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BuscarAutor.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarAutor.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\BuscarAutor.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarAutor.xaml.cs",
+              "RelativeToolTip": "Vistas\\BuscarAutor.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:36:13.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BuscaEdit.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscaEdit.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\BuscaEdit.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscaEdit.xaml.cs",
+              "RelativeToolTip": "Vistas\\BuscaEdit.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:52:02.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T05:04:12.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BuscarGenero.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarGenero.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\BuscarGenero.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscarGenero.xaml.cs",
+              "RelativeToolTip": "Vistas\\BuscarGenero.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:25:53.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AgregarLibro.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarLibro.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarLibro.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarLibro.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarLibro.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:47:05.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AgregarLibro.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarLibro.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarLibro.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarLibro.xaml",
+              "RelativeToolTip": "Vistas\\AgregarLibro.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T01:46:36.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AgregarEditorial.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarEditorial.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarEditorial.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarEditorial.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarEditorial.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwC4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:23:36.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServicioEditorial.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioEditorial.cs",
+              "RelativeDocumentMoniker": "Servicios\\ServicioEditorial.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Servicios\\ServicioEditorial.cs",
+              "RelativeToolTip": "Servicios\\ServicioEditorial.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAMwI4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:41:08.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AgregarEditorial.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarEditorial.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarEditorial.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\AgregarEditorial.xaml",
+              "RelativeToolTip": "Vistas\\AgregarEditorial.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T15:20:36.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "VistaLibro.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\VistaLibro.cs",
+              "RelativeDocumentMoniker": "Modelos\\VistaLibro.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\VistaLibro.cs",
+              "RelativeToolTip": "Modelos\\VistaLibro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:53:50.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VistaLibros.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaLibros.xaml",
+              "RelativeDocumentMoniker": "Vistas\\VistaLibros.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaLibros.xaml",
+              "RelativeToolTip": "Vistas\\VistaLibros.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T02:01:20.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VistaLibros.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaLibros.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaLibros.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaLibros.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaLibros.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:01:38.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BuscaEdit.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscaEdit.xaml",
+              "RelativeDocumentMoniker": "Vistas\\BuscaEdit.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\BuscaEdit.xaml",
+              "RelativeToolTip": "Vistas\\BuscaEdit.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T15:51:34.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "VistaEditoriales.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaEditoriales.xaml",
+              "RelativeDocumentMoniker": "Vistas\\VistaEditoriales.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaEditoriales.xaml",
+              "RelativeToolTip": "Vistas\\VistaEditoriales.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T15:54:20.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VistaEditoriales.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaEditoriales.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaEditoriales.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Vistas\\VistaEditoriales.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaEditoriales.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:54:50.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Libro.cs",
+              "RelativeDocumentMoniker": "Modelos\\Libro.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Libro.cs",
+              "RelativeToolTip": "Modelos\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:15:39.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Genero.cs",
+              "RelativeDocumentMoniker": "Modelos\\Genero.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Genero.cs",
+              "RelativeToolTip": "Modelos\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:15:06.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Editorial.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Editorial.cs",
+              "RelativeDocumentMoniker": "Modelos\\Editorial.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Editorial.cs",
+              "RelativeToolTip": "Modelos\\Editorial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:13:58.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Practica6_CRUD",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Practica6_CRUD.csproj",
+              "RelativeDocumentMoniker": "Practica6_CRUD.csproj",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Practica6_CRUD.csproj",
+              "RelativeToolTip": "Practica6_CRUD.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T05:18:10.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Autor.cs",
+              "RelativeDocumentMoniker": "Modelos\\Autor.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Modelos\\Autor.cs",
+              "RelativeToolTip": "Modelos\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:09:27.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica6_CRUD\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-05-12T05:27:09.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

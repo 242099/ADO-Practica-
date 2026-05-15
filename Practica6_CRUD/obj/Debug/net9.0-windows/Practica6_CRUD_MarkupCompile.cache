@@ -1,0 +1,20 @@
+﻿Practica6_CRUD
+
+
+winexe
+C#
+.cs
+D:\Visual Studio proyects\source\repos\Practica6_CRUD\obj\Debug\net9.0-windows\
+Practica6_CRUD
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Visual Studio proyects\source\repos\Practica6_CRUD\App.xaml
+13-1689256862
+
+26-1665600835
+2101140328845
+MainWindow.xaml;Vistas\AgregarAutor.xaml;Vistas\AgregarEditorial.xaml;Vistas\AgregarGenero.xaml;Vistas\AgregarLibro.xaml;Vistas\BuscaEdit.xaml;Vistas\BuscarAutor.xaml;Vistas\BuscarGenero.xaml;Vistas\BuscarLibro.xaml;Vistas\VistaAutores.xaml;Vistas\VistaEditoriales.xaml;Vistas\VistaLibros.xaml;Vistas\VistasGeneros.xaml;
+
+False
+

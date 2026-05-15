@@ -1,0 +1,34 @@
+﻿<UserControl x:Class="Practica6_CRUD.Vistas.AgregarLibro"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Practica6_CRUD.Vistas"
+             mc:Ignorable="d" 
+ d:DesignHeight="450" d:DesignWidth="600" Background="White">
+    <Grid>
+        <Label Content="ISBN del libro" HorizontalAlignment="Left" Margin="100,60,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="isbnTxt" HorizontalAlignment="Left" Margin="230,64,0,0" VerticalAlignment="Top" Width="180" Height="20"/>
+
+        <Label Content="Titulo del libro" HorizontalAlignment="Left" Margin="100,100,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="titTxt" HorizontalAlignment="Left" Margin="230,104,0,0" VerticalAlignment="Top" Width="180" Height="20"/>
+
+        <Label Content="Número de edición" HorizontalAlignment="Left" Margin="100,140,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="edicTxt" HorizontalAlignment="Left" Margin="230,144,0,0" VerticalAlignment="Top" Width="180" Height="20"/>
+
+        <Label Content="Año de edición" HorizontalAlignment="Left" Margin="100,180,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="añoTxt" HorizontalAlignment="Left" Margin="230,184,0,0" VerticalAlignment="Top" Width="180" Height="20"/>
+
+        <Label Content="Autor" HorizontalAlignment="Left" Margin="100,220,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="autorCbo" HorizontalAlignment="Left" Margin="230,224,0,0" VerticalAlignment="Top" Width="180" Height="22" DisplayMemberPath="nombreAutor"/>
+
+        <Label Content="Editorial" HorizontalAlignment="Left" Margin="100,260,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="editCbo" HorizontalAlignment="Left" Margin="230,264,0,0" VerticalAlignment="Top" Width="180" Height="22" DisplayMemberPath="nombreEditorial"/>
+
+        <Label Content="Género" HorizontalAlignment="Left" Margin="100,300,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="genCbo" HorizontalAlignment="Left" Margin="230,304,0,0" VerticalAlignment="Top" Width="180" Height="22" DisplayMemberPath="nombreGenero"/>
+
+        <Button x:Name="guardaBtn" Content="Guardar" HorizontalAlignment="Left" Margin="150,360,0,0" VerticalAlignment="Top" Width="80" Height="25" Click="guardaBtn_Click"/>
+        <Button x:Name="cancelBtn" Content="Cancelar" HorizontalAlignment="Left" Margin="300,360,0,0" VerticalAlignment="Top" Width="80" Height="25" Click="cancelBtn_Click"/>
+    </Grid>
+</UserControl>
